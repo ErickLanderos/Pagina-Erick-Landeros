@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Pago</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-8">
+                <div class="card">
+                    <div class="card-body">
+                        <h1 class="text-center mb-5">
+                            <strong>Calculo Aguinaldo</strong>
+                        </h1>
+                        
+                        <form>
+                            <div class="mb-4">
+                                <label class="form-label">Nombre del Empleado:</label>
+                                <input type="text" class="form-control" id="nombre">
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label class="form-label">Sueldo Mensual ($):</label>
+                                <input type="number" class="form-control" id="sueldo">
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label class="form-label">Meses Trabajados:</label>
+                                <input type="number" class="form-control" id="meses">
+                            </div>
+                            
+                            <div class="text-center">
+                                <button type="button" class="btn btn-primary btn-lg" onclick="irAResultados()">
+                                    Calcular Pago
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                    <strong>Erick Landeros Ugalde</strong>
+                    <strong>DS02SM-24</strong>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
